@@ -93,7 +93,7 @@ const Hero = () => {
     
   return (
     <div className='w-full h-full flex items-center justify-center  relative'>
-            <button className={`absolute top-13/100 text-8xl z-10 font-[sharpie] flex items-end transition-all p-0 m-0 w-fit h-fit
+            <button className={`absolute top-13/100 text-5xl sm:text-7xl md:text-7xl medium-height:text-5xl z-10 font-[sharpie] flex items-end transition-all p-0 m-0 w-fit h-fit
                         ${isReady 
                         ? "cursor-pointer styleButton" 
                         : "cursor-not-allowed "}
@@ -108,13 +108,13 @@ const Hero = () => {
                     value={text}
                     onChange={(e) => setText(e.target.value)}
                     placeholder=""
-                    className="text-5xl text-center border px-3 py-2  outline-none h-[10%] w-[50%]  shadow-inner shadow-black bg-[#B4E9B4] absolute top-3/10  "
+                    className="text-5xl text-center border px-3 py-2  outline-none h-[10%] w-full xs:w-8/10 md:w-7/10 bw:w-5/10  shadow-inner shadow-black bg-[#B4E9B4] absolute top-3/10  "
                 />
                 
-                <div className='grid grid-cols-11 grid-rows-4 h-4/10 w-55/100 absolute top-5/10 '>
-                    <div className='col-span-3 col-start-1 row-start-1 row-span-4 p-1.5 cursor-pointer colorCreative' onClick={setCreative}>
+                <div className='flex gap-4 md:h-4/10 lg:w-55/100 bw:w-7/10 md:w-9/10 absolute top-5/10 '>
+                    <div className='p-1.5 flex-1 cursor-pointer colorCreative' onClick={setCreative}>
                         <div className='w-full h-full flex flex-col bg-white '>
-                            <div className='flex-3  p-2 overflow-hidden'>
+                            <div className='lg:flex-3 md:flex-5  medium-height:flex-5 p-2 overflow-hidden'>
                                 <video autoPlay muted loop preload="metadata"
                                 src={creative}/>
                             </div>
@@ -123,9 +123,9 @@ const Hero = () => {
                             </div>
                         </div>
                     </div>
-                    <div className='col-span-3 col-start-5 row-start-1 row-span-4 p-1.5 cursor-pointer colorMinimal' onClick={setMinimal}>
+                    <div className='flex-1 p-1.5 cursor-pointer colorMinimal' onClick={setMinimal}>
                         <div className='w-full h-full flex flex-col bg-white'>
-                            <div className='flex-3  p-2 overflow-hidden'>
+                            <div className='lg:flex-3 md:flex-5 medium-height:flex-5 p-2 overflow-hidden'>
                                 <video autoPlay muted loop preload="metadata"
                                 src={minimal}/>
                             </div>
@@ -135,9 +135,9 @@ const Hero = () => {
                         </div>
                     </div>
                         
-                    <div className='col-span-3 col-start-9 row-start-1 row-span-4 p-1.5 cursor-pointer colorElegant' onClick={setElegant}>
+                    <div className='flex-1 p-1.5 cursor-pointer colorElegant' onClick={setElegant}>
                         <div className='w-full h-full flex flex-col bg-white'>
-                            <div className='flex-3  p-2 overflow-hidden'>
+                            <div className='lg:flex-3 md:flex-5 medium-height:flex-5 p-2 overflow-hidden'>
                                 <video autoPlay muted loop preload="metadata"
                                 src={elegant}/>
                             </div>

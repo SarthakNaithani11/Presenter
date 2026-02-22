@@ -42,8 +42,8 @@ function App() {
 
   return (
     <div className='w-screen h-screen flex flex-col bg-white p-5'>
-        <div className='w-full flex-6 bg-[#82EDA6] rounded-3xl relative'>
-          <div className="z-0 pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(255,255,255,1)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,1)_1px,transparent_1px)] bg-[size:5%_10%]">
+        <div className='w-full md:flex-6 flex-9 bg-[#82EDA6] rounded-3xl relative'>
+          <div className="z-0 pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(255,255,255,1)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,1)_1px,transparent_1px)] md:bg-[size:5%_10%] ">
             </div>
           <div className='w-full h-full'>
             <Routes>
@@ -53,11 +53,11 @@ function App() {
             </Routes>
           </div>
         </div>
-        <div className='flex-1 flex justify-between '>
+        <div className='flex-1 flex bw:justify-between justify-center'>
             <h1 className='text-[13cqmin] badeen-display-regular inline-block leading-none cursor-pointer'onClick={home}>PRESENTER</h1>
-            <div className='flex flex-col h-full justify-end'>
+            <div className='bw:flex hidden flex-col h-full justify-end'>
                 <p className='font-[satoshi] text-[3cqmin] block'>AI Powered Presentation</p>
-                <div className='font-[satoshi] text-[3cqmin] flex gap-2'>
+                <div className='font-[satoshi] text-[3cqmin] flex gap-2 '>
                   <p >Maker For </p>
                   <p ref={textRef}>Students</p>
                 </div>

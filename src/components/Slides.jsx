@@ -80,10 +80,10 @@ const Slides = () => {
 
   return (
     <div className='w-full h-full flex justify-center items-center relative overflow-clip'>
-      <h1 className='font-[sharpie] text-[8cqmin] z-2'>Generating Your Presentation</h1>
-      <h1 className='font-[sharpie] text-[8cqmin] z-2 text-stagger'>...</h1>
+      <h1 className='font-[sharpie] text-3xl md:text-6xl bw:text-[8cqmin] z-2'>Generating Your Presentation</h1>
+      <h1 className='font-[sharpie] text-3xl md:text-6xl bw:text-[8cqmin] z-2 text-stagger'>...</h1>
 
-      <div className='w-full h-full absolute grid grid-cols-20 grid-rows-10 overflow-clip'>
+      <div className='w-full h-full absolute md:grid hidden grid-cols-20 grid-rows-10 overflow-clip'>
         {Array.from({ length: 200 }).map((_, i) => (
           <div
             key={i}

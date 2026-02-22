@@ -21,3 +21,24 @@
   transform: translateY(8px);
   box-shadow: 0px 0px 0px #0A5C4A;
 }
+
+@theme {
+  --breakpoint-xs: 500px;
+  --breakpoint-md: 800px;
+  --breakpoint-bw: 1050px;
+  --breakpoint-lg: 1350px;
+}
+
+@custom-variant short-height (
+  @media (max-height: 750px)
+);
+@custom-variant medium-height (
+  @media (max-height: 850px)
+);
+
+@custom-variant short (
+  @media (min-height: 750px)
+);
+@custom-variant medium (
+  @media (min-height: 850px)
+);
