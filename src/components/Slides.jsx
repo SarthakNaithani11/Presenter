@@ -23,27 +23,27 @@ const Slides = () => {
   "#CDB4DB"  // muted purple
 ];
 
-  // useEffect(() => {
-  //   const boxes = gsap.utils.toArray(".grid-box");
+  useEffect(() => {
+    const boxes = gsap.utils.toArray(".grid-box");
 
-  //   const interval = setInterval(() => {
-  //     const randomBox =
-  //       boxes[Math.floor(Math.random() * boxes.length)];
+    const interval = setInterval(() => {
+      const randomBox =
+        boxes[Math.floor(Math.random() * boxes.length)];
 
-  //     const randomColor =
-  //       pastelColors[Math.floor(Math.random() * pastelColors.length)];
+      const randomColor =
+        pastelColors[Math.floor(Math.random() * pastelColors.length)];
 
-  //     gsap.to(randomBox, {
-  //       backgroundColor: randomColor,
-  //       duration: 0.8,
-  //       yoyo: true,
-  //       repeat: 1
-  //     });
+      gsap.to(randomBox, {
+        backgroundColor: randomColor,
+        duration: 0.8,
+        yoyo: true,
+        repeat: 1
+      });
 
-  //   }, 60);
+    }, 60);
 
-  //   return () => clearInterval(interval);
-  // }, []);
+    return () => clearInterval(interval);
+  }, []);
 
   const topic = location.state?.topic;
   const theme = location.state?.aesthetic;
