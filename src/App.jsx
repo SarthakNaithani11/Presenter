@@ -6,6 +6,7 @@ import { Routes, Route, Link, Navigate, useNavigate } from "react-router-dom";
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { TextPlugin } from "gsap/TextPlugin";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 gsap.registerPlugin(TextPlugin);
 
 
@@ -64,6 +65,7 @@ function App() {
                   
             </div>
         </div>
+        <SpeedInsights />
     </div>
   )
 }
